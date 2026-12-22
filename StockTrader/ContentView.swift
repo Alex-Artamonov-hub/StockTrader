@@ -5,19 +5,23 @@
 //  Created by Alex Artamonov on 12/14/26.
 //
 
+
 import SwiftUI
 
 struct ContentView: View {
+
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
-    }
-}
+
+        TabView {
+
+            DashboardView()
+                .tabItem {
+                    Label(
+                        "Dashboard",
+                        systemImage: "chart.bar.fill"
+                    )
+                }
+
 
 #Preview {
     ContentView()
