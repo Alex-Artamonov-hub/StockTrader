@@ -39,7 +39,15 @@ class AlphaVantageService {
             let (data, _) = try await URLSession.shared.data(
                 from: url
             )
+            let responseText = String(
+                data: data,
+                encoding: .utf8
+            ) ?? "Could not read response"
 
+            print("ALPHA VANTAGE RESPONSE:")
+            print(responseText)
+            
+            
             let response = try JSONDecoder().decode(
                 GlobalQuoteResponse.self,
                 from: data
