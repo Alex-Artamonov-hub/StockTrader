@@ -6,6 +6,7 @@
 //
 
 
+
 import SwiftUI
 
 struct ContentView: View {
@@ -22,7 +23,28 @@ struct ContentView: View {
                     )
                 }
 
+            StockSearchView()
+                .tabItem {
+                    Label(
+                        "Search",
+                        systemImage: "magnifyingglass"
+                    )
+                }
 
+            WatchlistView()
+                .tabItem {
+                    Label(
+                        "Watchlist",
+                        systemImage: "star.fill"
+                    )
+                }
+
+            
+                
+        }
+        .tint(.green)
+    }
+}
 #Preview {
     ContentView()
 }
