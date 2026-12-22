@@ -121,7 +121,12 @@ struct DashboardView: View {
 
             ForEach(service.stocks) { stock in
 
-                StockRowView(stock: stock)
+                NavigationLink {
+                    StockDetailView(stock: stock)
+                } label: {
+                    StockRowView(stock: stock)
+                }
+                .buttonStyle(.plain)
 
             }
         }
