@@ -7,6 +7,7 @@
 
 
 
+
 import SwiftUI
 
 struct ContentView: View {
@@ -39,8 +40,13 @@ struct ContentView: View {
                     )
                 }
 
-            
-                
+            PortfolioView()
+                .tabItem {
+                    Label(
+                        "Portfolio",
+                        systemImage: "briefcase.fill"
+                    )
+                }
         }
         .tint(.green)
     }
